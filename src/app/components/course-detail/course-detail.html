@@ -1,0 +1,58 @@
+@if (course) {
+  <div class="detail-container">
+    <button class="btn-back" routerLink="/">← Volver a Cursos</button>
+
+    <div class="detail-content">
+      <div class="detail-image">
+        <img [src]="course.image" [alt]="course.title" />
+      </div>
+
+      <div class="detail-info">
+        <h1>{{ course.title }}</h1>
+
+        <div class="meta-info">
+          <span class="instructor">
+            <strong>Instructor:</strong> {{ course.instructor }}
+          </span>
+          <span class="level">
+            <strong>Nivel:</strong> {{ course.level }}
+          </span>
+          <span class="duration">
+            <strong>Duración:</strong> {{ course.duration }}
+          </span>
+          <span class="rating">
+            <strong>Calificación:</strong> ⭐ {{ course.rating }}/5
+          </span>
+        </div>
+
+        <div class="description">
+          <h3>Descripción del Curso</h3>
+          <p>{{ course.description }}</p>
+        </div>
+
+        <div class="course-details">
+          <h3>Lo que aprenderás</h3>
+          <ul>
+            <li>Fundamentos teóricos completos</li>
+            <li>Proyectos prácticos paso a paso</li>
+            <li>Acceso a comunidad de estudiantes</li>
+            <li>Certificado al completar el curso</li>
+            <li>Soporte técnico continuo</li>
+          </ul>
+        </div>
+
+        <div class="course-action">
+          <div class="price-section">
+            <span class="price">${{ course.price }}</span>
+            <button class="btn-enroll">Inscribirse Ahora</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+} @else {
+  <div class="no-course">
+    <p>Selecciona un curso para ver sus detalles</p>
+    <button routerLink="/">Ver Todos los Cursos</button>
+  </div>
+}

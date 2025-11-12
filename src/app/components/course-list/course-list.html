@@ -1,0 +1,23 @@
+<div class="course-list-container">
+  <h2>Nuestros Cursos</h2>
+  <div class="courses-grid">
+    @for (course of courses; track course.id) {
+      <div class="course-card" (click)="selectCourse(course)">
+        <img [src]="course.image" [alt]="course.title" />
+        <div class="course-content">
+          <h3>{{ course.title }}</h3>
+          <p class="instructor">Por: {{ course.instructor }}</p>
+          <p class="description">{{ course.description }}</p>
+          <div class="course-meta">
+            <span class="level">{{ course.level }}</span>
+            <span class="rating">⭐ {{ course.rating }}</span>
+          </div>
+          <div class="course-footer">
+            <span class="price">${{ course.price }}</span>
+            <button class="btn-details">Ver Detalles</button>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
