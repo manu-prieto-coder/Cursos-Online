@@ -235,7 +235,7 @@ El servicio contiene 6 cursos de ejemplo:
 
 ---
 
-## 🛣️ Rutas de la Aplicación
+## Rutas de la Aplicación
 
 Las rutas están configuradas en `/src/app/app.routes.ts`:
 
@@ -261,7 +261,7 @@ export const routes: Routes = [
 
 ---
 
-## 🎨 Estilos y Diseño
+## Estilos y Diseño
 
 ### Esquema de Colores
 
@@ -291,7 +291,7 @@ export const routes: Routes = [
 
 ---
 
-## 🏗️ Jerarquía de Componentes
+## Jerarquía de Componentes
 
 ```
 <app-root> (App Component)
@@ -310,7 +310,7 @@ export const routes: Routes = [
 
 ---
 
-## 🚀 Cómo Ejecutar
+## Cómo Ejecutar
 
 ### Instalar dependencias
 ```bash
@@ -338,7 +338,7 @@ ng test
 
 ---
 
-## 📁 Estructura de Carpetas
+## Estructura de Carpetas
 
 ```
 src/
@@ -385,7 +385,7 @@ src/
 
 ---
 
-## 🔄 Flujo de Datos
+## Flujo de Datos
 
 ### Obtener Listado de Cursos
 1. **CourseList** se inicializa
@@ -405,20 +405,20 @@ src/
 
 ---
 
-## 🎯 Características Principales
+## Características Principales
 
-✅ **Responsive Design** - Adaptado para móvil, tablet y desktop
-✅ **6 Cursos de Ejemplo** - Con información realista
-✅ **Navegación SPA** - Single Page Application con routing
-✅ **Servicio Centralizado** - CourseService gestiona los datos
-✅ **Estilos Modernos** - Gradientes, animaciones y efectos
-✅ **Interfaz Intuitiva** - Fácil de navegar
-✅ **TypeScript** - Tipado completo
-✅ **Componentes Reutilizables** - Arquitectura limpia
+ **Responsive Design** - Adaptado para móvil, tablet y desktop
+ **6 Cursos de Ejemplo** - Con información realista
+ **Navegación SPA** - Single Page Application con routing
+ **Servicio Centralizado** - CourseService gestiona los datos
+ **Estilos Modernos** - Gradientes, animaciones y efectos
+ **Interfaz Intuitiva** - Fácil de navegar
+ **TypeScript** - Tipado completo
+ **Componentes Reutilizables** - Arquitectura limpia
 
 ---
 
-## 🔮 Mejoras Futuras
+## Mejoras Futuras
 
 - [ ] Integración con API backend
 - [ ] Formulario de inscripción
@@ -433,7 +433,7 @@ src/
 
 ---
 
-## 📚 Referencias
+## Referencias
 
 - [Documentación de Angular](https://angular.dev)
 - [Guía de CLI de Angular](https://angular.dev/tools/cli)
